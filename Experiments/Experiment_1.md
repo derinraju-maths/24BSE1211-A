@@ -21,11 +21,12 @@ Introduce Python as an effective programming tool for computational mathematics,
 Write and execute foundational Python programs demonstrating: (1) Hello World, (2) Basic Arithmetic Operations ($a=5, b=3$), (3) Variables and Data Types ($x=10, y=3.14, z=\text{"Python"}$), (4) List creation and manipulation (`fruits = ["apple", "banana", "cherry"]`), (5) `for` and `while` loops, (6) `if-elif-else` conditional statements, (7) Function definition and calling, (8) File reading and writing (`example.txt`), and (9) Exception handling for division by zero ($10/0$).
 
 ### Python Code
-<img width="1209" height="516" alt="image" src="https://github.com/user-attachments/assets/c5cf4550-044b-4a81-8bfd-62726462c9b5" />
-<img width="668" height="522" alt="image" src="https://github.com/user-attachments/assets/54e8d01b-6351-41c4-99fd-16a650bae2ae" />
-<img width="727" height="368" alt="image" src="https://github.com/user-attachments/assets/a60ecd09-c39b-4942-a1d1-2d1203bfb740" />
-
-
+<img width="793" height="507" alt="image" src="https://github.com/user-attachments/assets/72d1dd06-6129-471a-9aad-9003bf94c8bd" />
+<img width="745" height="369" alt="image" src="https://github.com/user-attachments/assets/c1800154-5b45-4573-9730-5327376b234c" />
+<img width="768" height="670" alt="image" src="https://github.com/user-attachments/assets/bf7b5245-0eb0-43bd-acaa-ceb4401977c9" />
+<img width="841" height="592" alt="image" src="https://github.com/user-attachments/assets/aaae501e-c90e-4c21-888c-4624ec89edbc" />
+<img width="745" height="194" alt="image" src="https://github.com/user-attachments/assets/0885948e-70d8-43f4-8dde-01c9be7664f3" />
+<img width="995" height="621" alt="image" src="https://github.com/user-attachments/assets/f381a7ac-818c-4802-bd7f-d49029498032" />
 
 
 ### Result and Discussion
