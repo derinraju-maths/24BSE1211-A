@@ -4,7 +4,7 @@
 Introduce Python as an effective programming tool for computational mathematics, covering basic arithmetic operations, variables and data types, lists, loops, conditional statements, functions, user input, file operations, and exception handling.
 
 ### Theory & Computational Context
-* **Analytical Formulation:** Mathematical algorithms rely on four foundational computational structures: scalar arithmetic over $\mathbb{Z}$ and $\mathbb{R}$, ordered sequences $\{a_n\}_{n=0}^{N-1}$, iterative recurrence relations $S_N = \sum_{k=0}^{N-1} a_k$, and piecewise conditional branching (such as classifying roots via the discriminant $\Delta = b^2 - 4ac$).
+* **Analytical Formulation:** Mathematical algorithms rely on four foundational computational structures: scalar arithmetic over $\mathbb{Z}$ and $\mathbb{R}$, ordered sequences $\{a_n\}_ {n=0}^{N-1}$, iterative recurrence relations $S_N = \sum_{k=0}^{N-1} a_k$, and piecewise conditional branching (such as classifying roots via the discriminant $\Delta = b^2 - 4ac$).
 * **Computational Bridge:** In Python, mathematical variables map to typed objects (`int`, `float`, `str`), sequences map to mutable `list` structures, and iterative summation or root-finding maps to `for`/`while` loops and `def` functions. Exception handling (`try-except`) guards numerical pipelines against singular operations such as division by zero ($1/0$).
 
 ### Algorithm
